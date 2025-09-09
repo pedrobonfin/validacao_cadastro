@@ -1,0 +1,33 @@
+* {
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background-color: lightblue;
+}
+
+form {
+    border: 6px solid darkblue;
+    width: 360px;
+    justify-content: center;
+    background-color: lightskyblue;
+border-radius: 50px;
+}
+
+input {
+    background-color: lightblue;
+}
+
+button {
+    background-color: lightsteelblue;
+}
+
